@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:50:49Z",
+  "generatedAt": "2026-12-14T02:27:59Z",
   "alert": {
     "level": "high",
     "score": 81,
@@ -186,8 +186,16 @@
       "title": "Health officials found ‘major’ irregularities at plant linked to cyclospora outbreak - The Washington Post",
       "source": "The Washington Post",
       "sourceType": "newsroom",
-      "published": "2026-12-12T10:01:52Z",
+      "published": "2026-12-12T18:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWhYV01PejlxT25QMjBwZnZZeWtFbHdqVElJdEg1VVROajJKUTVQM3lBZ0cxV1pqcFZjN3RIeWFIUFhWTmVUT0VfQjg1cmJ6UllRQ1ZVYTRJa3ZUa0pUaVk1aWdYV0tIaktwazNZRFlJa1pYaGNpUTNlSzZHNjQzQlpPQTNYSWtXTUpMOWhrQ25mdW9iUTF4Y3R2VUVDSmZ3UDJzSW41WkRjcWVxSUZQdmJiSUFxbGIwUVJULW5ZZHFsbThG?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "Taylor Farms plant linked to cyclosporiasis outbreak had string of violations - The Independent",
+      "source": "The Independent",
+      "sourceType": "newsroom",
+      "published": "2026-12-12T22:19:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajIwRFRORElYb2V2bGx5Z29tck9Lc0tBNkFyeHFnMk1tUzVTOUxCMnJSRjJvU0hteml6eV9YaElsWFpzZEU3WjVjNlhlTmNvaTkxQkQ4c1JtWFNoMG9FWW1pSDJMTFhtOUhNaHpIT1doY3piUk5tc3d0UWN1ZmxZQ1RON3NzUFA2ZmVkRXByVGVRaDk2Y2R1NlVfTkxSbGU3aUlyTE40M2lIckFNQ002aXRlQjgxRDZGc0dIYnRsU2Vkdw?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
@@ -195,15 +203,7 @@
       "source": "The Detroit News",
       "sourceType": "newsroom",
       "published": "2026-12-12T18:10:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUk9nX0E3RTIzNG5mc2xDLVdhei05allQZDAxWTZsMkFDZ3NCejdad1I5STBmcFQ2UDJVZE9VbUFudVFtOUw4N2RIRVRreEJvTy05ZEtISlliODJBZlRHdlA3bk1Fdk10RDhacFFkd3pVQjl1MmlkQktRS0d6dnROa1VXcWxXcUVSbUhCaEcwMTZySl9FNVdQVnJyYnVnbGVDM3FDY1lWNnhwM005UE5wZEJodXZsMFpOUmV0eTIwSjV2S3dYcmJmOUtEX3FVYnBR?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "Taylor Farms plant linked to lettuce that sparked explosive diarrhea outbreak had string of violations - The Independent",
-      "source": "The Independent",
-      "sourceType": "newsroom",
-      "published": "2026-12-12T22:19:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajIwRFRORElYb2V2bGx5Z29tck9Lc0tBNkFyeHFnMk1tUzVTOUxCMnJSRjJvU0hteml6eV9YaElsWFpzZEU3WjVjNlhlTmNvaTkxQkQ4c1JtWFNoMG9FWW1pSDJMTFhtOUhNaHpIT1doY3piUk5tc3d0UWN1ZmxZQ1RON3NzUFA2ZmVkRXByVGVRaDk2Y2R1NlVfTkxSbGU3aUlyTE40M2lIckFNQ002aXRlQjgxRDZGc0dIYnRsU2Vkdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObEtsU1B1NGJWUkMwVGFneWViOTlhZndmRjlzUVdhRFFyTjg4RFk4U2dSU3AyZmdySDZQRE5lWE4zOWRaZlE0djRXS3dwd1lraGdrQ25wTkpJMkNkWFVCM0lSRVZRY1dfLUxQRDd0UGluanlzSHhaNm83NXpYblRVd24tN1BWcVhJOURERGhiS0FXdHRUc1R6SDJNLUR0WUdiRWRkQ2VRWl9KVTJsNThBOFRTWHVqWTNod3BHaWtVUjliZ2kxUFRTUzJJQi1oQWhaaTJHRW1fYnpIVHZWMzhqMHNhYUx0SGt1RkoxSA?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
@@ -215,14 +215,6 @@
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
-      "title": "IFPA Launches Food Safety Moonshot to Reduce Foodborne Illness - Quality Assurance & Food Safety",
-      "source": "Quality Assurance & Food Safety",
-      "sourceType": "newsroom",
-      "published": "2026-12-11T21:19:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeW1yRmp0amtZbE8xd0lTNWh4cVh5UkFqLU1RNXo2TjFteE5EaGhyUzdVVDdPbXZLV1E1RjFtYm9qLXpiTjdPcVMwYzZjM1NUN0huOEZNRVFqSkVmcFp2NHRtaUhkUnFWZEIzcVVPV3JnUEU4VGlVRF95ZGx1bE05Q1JYc25KTFJubzNxX3lWaWdlZzBnaXJYQlZ0T3dOTGxiSzQ4?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
       "title": "A summer of recalls exposes holes in the nation’s food safety net - Jacksonville Journal-Courier",
       "source": "Jacksonville Journal-Courier",
       "sourceType": "newsroom",
@@ -231,21 +223,29 @@
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
-      "title": "Public health experts discuss advances in food-borne illness detection - Fox 10 News",
-      "source": "Fox 10 News",
+      "title": "YUM, WMT Stocks In Focus: CDC Declares Cyclospora Outbreak Over After Nearly 13,000 Cases - Stocktwits",
+      "source": "Stocktwits",
       "sourceType": "newsroom",
-      "published": "2026-12-11T12:59:00Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdkc5M0tCSFJFSWV0ZE5RbVU1ell0Nk1nZ0hlbG51OTVIeGpjMHRRTGZNMGZoTXk0aG9nSmtsNXdfNWxpSVF5VUM1MjhVaEdTMk9qMVhrNk9wd2EwdGZacE5uUE5Cc3NsQ0MyX3dqQ1pmUVZabFAwb3pTUjBrLWkwTG9BRlNRTHg4TzZuR1JkVHVPNkVtMFdNSkJEdzJMUGl4ckE3RDR30gG6AUFVX3lxTE00R21NVkxYLVdxajJKb3g1czVSVTJtbTNHOTFDajFGSlhNSWJrX2hOUUxmSjNyWkVNLUJ0UHU3ZDdoTXBpUWM3R3M5ZDNyRUxvNnhodDJTOVBwYlFLZ0hzNnFJcFZjeGs5X1BqX2pVbzJ4cWJNYkxIaXBwRzl6YkZGamd4NjY3TGllaUZvZUFFcUUzWkpXa1FlU1FvQWFzeXpmbXFRYzRGUUVxdXhLekg2amZldWFETFNXQQ?oc=5",
+      "published": "2026-12-12T13:52:39Z",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSm9CeTg0b3oybnJyRGt5MUY5TnBjQnlYVThVbzJ2SFRCMmh2eU9SNFNRVEZzeXN3YnJoX2FyTnUtNFZiaGJGU2VURE5IYmZWYWU3eWp5RFpKa19oaTlzQVRMb1Y4clR3dklmMVRrTnpxMG1oUW53Y0R5OFp4TjI2NVdJcVlSeWlUSGxNLW5YR0daOXRjdjkwbGtFM2kxQklSdWdlMkQyYkkyY2JXZ05Ga19QMHlxbDdiZmJKa1lVR0kzRnZMNWxhb3AyeVZBUG91VjRTVVllQmRpUGQxamlEeFhtSncwdw?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "CDC Confirms More Than 17,000 Cases in Cyclosporiasis Outbreak Tied to Mexican Lettuce - Wisevoter",
+      "source": "Wisevoter",
+      "sourceType": "newsroom",
+      "published": "2026-12-12T07:38:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDZJdjlGVmZrTGFaME10OFJ6ZjFnX3ZxcWJzaXBScjA2Z0tvNUNBODVkX2ZBZVBseEoyR3ZZNjNwUU9VYThGV21jVHJtckw4OGtwRjNRTk1NaEJKZjRIOTR2N205M0lBZnRNcjBpQW9yZUEyRHhBNDVLc2JrRVRyM3FsRm4xbUc4dmtsSW13?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     }
   ],
   "blog": {
-    "date": "2026-12-13",
-    "window": "News published on December 12, 2026",
+    "date": "2026-12-14",
+    "window": "News published on December 13, 2026",
     "title": "News in Reverse: start with the verified scope",
-    "dek": "Yesterday’s public feed contained 6 indexed item(s). The daily brief works backward from official scope before adding headlines.",
+    "dek": "Yesterday’s public feed contained 0 indexed item(s). The daily brief works backward from official scope before adding headlines.",
     "paragraphs": [
-      "The headline trail, newest first: Health officials found ‘major’ irregularities at plant linked to cyclospora outbreak; ‘Major’ irregularities found at Taylor Farms plant linked to cyclospora outbreak; Taylor Farms plant linked to lettuce that sparked explosive diarrhea outbreak had string of violations.",
+      "The headline trail, newest first: no new indexed headlines.",
       "The stable reference point remains 1,645 federally confirmed domestically acquired cases across 47 reporting states. State totals may be newer, broader, or include probable cases.",
       "The current federal source finding applies to a large five-state lettuce-linked subset. Water remains a possible general transmission route, but the current CDC and FDA pages do not identify a municipal water system as this outbreak’s source."
     ],
