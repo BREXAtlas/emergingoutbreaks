@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:45:33Z",
+  "generatedAt": "2026-12-19T15:53:53Z",
   "alert": {
     "level": "high",
     "score": 81,
@@ -183,6 +183,14 @@
       "summary": "Michigan reported 2,640 cases at the state level and reiterated the need for Cyclospora-specific testing."
     },
     {
+      "title": "More than 11,500 cyclosporiasis cases reported in 41 states: CDC - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceType": "newsroom",
+      "published": "2026-12-18T05:25:39Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjFGNXdMLUNQNzUzOWJmQmNNV1F4NlRSeWMzXzFHMDBmMWo3elduQ1RpZXZZdl9WUmlvdFB0SkNpdlE0ejdnLUs1bEpTXzM2clZOWHFHa0ptbXJQYU1Yc1duc0xHak5oaTZKSGNneHd2RUd5UXJlSjNwb3JCajJnek9NMnVsM3p4eVJXS0k4X0xham1VZ1ZlTmFEc9IBoAFBVV95cUxQM1dkMWNBZ1VidUtPWHdBZWpEcmFLYU9LRTJ0RnhGeHVmUktNWnJsOEtYNTVzYjJIV0JOUnVCbHVuWUhveTlrVE11ZHh6MjY1WlJheHhVYnRNVW03Wk5FdGJCemJlcV80OVlQWFg5UHlSVzdWTWZNNkNXQ09tUWlHMmc2eFljcUZNLTVoVmotT3NrcWlKRUlQNE5Lb092QTZ3?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
       "title": "FDA finds potential source of cyclosporiasis outbreak linked to lettuce - ABC7 Los Angeles",
       "source": "ABC7 Los Angeles",
       "sourceType": "newsroom",
@@ -191,11 +199,27 @@
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
-      "title": "YIR: CYCLOSPORA OUTBREAK TIED TO LETTUCE - Houston Style Magazine",
-      "source": "Houston Style Magazine",
+      "title": "OSDH: 426 cyclosporiasis cases recorded across Oklahoma - KOKH",
+      "source": "KOKH",
       "sourceType": "newsroom",
-      "published": "2026-12-18T14:32:42Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZmNqS3FYMlJmOUlmVU4tQ2NtSUN4djJleGlIV1hQa25ZX3VrZzNJaTVRNmVpaWlzUXRRVi10VWtUUE5XSG9YMmhTUTYyTmFPaHRydDRJNkVsUVphZE92c0ZYMzZsdW1lS21saXZDT3laSng2RXN2dzFWYWFrY0x3aDc3ckhvOVpXOTJR?oc=5",
+      "published": "2026-12-19T10:44:27Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVpPQ3FNX05YeFhBcmxHM0NyUjhhWmJ4WWJUamU5Mjh1bV9ia3ZDRE8yeFYtQWg4R09UeDhzQWdfOEltaEdFR2xmRl92cUFIRXFHWWFJSTVKUWVvdzh5LVd1blViVzNjeXZ2Q1R6RUhhbGQ2MWIwSl9xMS1oX2picFN2dFZiSWF4M3RtRWRTU0c5N3BTUDFYclFoMWhTa0ctelE?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "Here's where cyclosporiasis is spreading as cases are confirmed in 32 states - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceType": "newsroom",
+      "published": "2026-12-18T07:28:41Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZHUXdQQl9hOUN1N0hOb2c1NFVNaXdaNzlGUFlaMmZDR3poLUIzajllQkwyTDJIbmVjNmVxTzFKd2xwRjJnWEstbUdmVHI5dkdwMjc2aTNJaW1FODNfQlZnRTZDZ0hyLUZIbEt5b2N6NWxsRFNXWmpuenBTaGZqM1RHYm8wLUpReER4ei1EOFdHRkxfaWYwdEV1RzDSAaIBQVVfeXFMTzZOYWhBZjdzcVBVY19QbnhkblNhczd5aHJzeFMxMEJjV0V2NmRCR2pEd3VhcGFYRTFQbjlCU3RlNEhEcmExLTZ6SU1WdW10NW4xSWNBUmpUUUlrakpKcmlUQnBiQ3EtZHE4dnNqaDNBWnBIZUMyTEJuOEk1c29VREpfaWJ2VDliM01qbjZub2RLZnkybmRiMXYyOFA0aDNQc3lB?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "Cyclospora sickened 12,000. The FDA delayed a rule that could have limited the spread. - The National Desk",
+      "source": "The National Desk",
+      "sourceType": "newsroom",
+      "published": "2026-12-19T03:56:37Z",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSzRFd3lMVldZNTdQRGd6dGVuczQ0Vkl0ejdXTV9STFItT1N5NW4xdkg1Q09RWEVWR0pWbnFSVVlGdW5hNkIyMUVRTTA0OG04dlk3MHpqVE5JakRaMHBmdDhhWjBaQWJRTmRldzRzV3ItWmdkVWhTY25nUTF5TExWeVlXQ3Fwdk5TSXNYV1lMQW5jaDBGMWdfdUdZZnhYNF9UbjZFZkNGTHdUWncyT0hSbTlTd3RrNV9vM0ljWkVaRXBrT3BVaHZPQmphcml3UWd3Z1hjbEQzeHZXb1BMMEs4ZEFHRUpUbUxw?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
@@ -207,45 +231,21 @@
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
-      "title": "Cyclospora outbreak: What went wrong? | Consumer Reports - WESH",
-      "source": "WESH",
+      "title": "YIR: CYCLOSPORA OUTBREAK TIED TO LETTUCE - Houston Style Magazine",
+      "source": "Houston Style Magazine",
       "sourceType": "newsroom",
-      "published": "2026-12-16T21:52:00Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFc0MWNXMUlwVmxuZ3lfTURmTWJOYmZ6QXNnTTdhZDZpQnFSR0RFQTVReXFaQmlyTnUxMXVwX0tQX09wb0l2TGtIX05ReVpRUzFhdFltZTRiWmtEYWVfcndNY01JeGZOQjRVRE9WendGdWlnNGlZOGRhZjRHemJDalI4cmFLZUk5R3pSTmh0U3h5UldK?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "Cyclospora cases climb to nearly 14,000 nationwide; Florida reports more than 400 - cw34.com",
-      "source": "cw34.com",
-      "sourceType": "newsroom",
-      "published": "2026-12-17T14:46:55Z",
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOV1BnTng3OVdYU3Fkd01iOFh5bnBBaGJzVzlva0wyRXI3OU1wdFJldHpmeFVKY1d0cVZWT1VfbHAtTjRMUWU1QndNc1U4OEZZZHVQeFNQQU5Odm1fb3VReDJ2RTdNMlJPam1GTTkyYm5hRzdrNnpWMEVlSld6Wi1MMExLbGdkd2FmNWg2Ny1vY2d5aDd1QmlHQ202YzV2alVxYk1mbVZXbWVDTkduazNiT1pnejNtcTZkOUFyYTkwamR0Zjdvc3NyNUJUR2pIY2IwY2ZlSWk0VlYxZ0FoOTB0Z2dtRnpqTVdwT185OGI3WGNKYm1YcllOT080ckw4NDVJTjhrMDNlbElkUUhUWjlfcUhXZlVGMlM5LTdveWU0LWM1SS1mYml2cEItaUY3d1lsa1l1MlhGNDM1VkdmYmZaMV9lNG1qdXJLLXpMYUlPSTkzdl9wVE9XeGdpYTdPYW5sNV9PR0JCWmZmTlBQSWplczFTMHFtZVRxUHpFSl9EaVZnYWZTdUJkOGotZFBwQ2ZsRklJMjBfV3RlTF9ITE5DcWJKUm9qd19PbVE?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "What Consumer Reports says went wrong in the Cyclospora outbreak - Vertical Farm Daily",
-      "source": "Vertical Farm Daily",
-      "sourceType": "newsroom",
-      "published": "2026-12-17T13:24:41Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUJCX09zMHhDQjJJdkxJOXRpTFptanl0WkktRURwaHc4TEpPdW4zdU51Z2MtZ1NVci1VNUhSdDVFR21vSGh4RXdqRUFnVXloS2I4dG9DWkRBZFZiNWxJcHJXclBkTkg3Z0VkNkZRRzJTYVhZRnZUQWh5aDR6RW1vSWVmdW5HUlpGcWF0MF8wazFHempSNkpKS19MU0tId0l0WWZVU3ZqNHIta09EZ3BIemdTcTU5UQ?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "The summer the restaurant industry received a food safety wake-up call - Restaurant Business",
-      "source": "Restaurant Business",
-      "sourceType": "newsroom",
-      "published": "2026-12-17T18:27:49Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZVBnTzVkYThpR29iZ2dQX1RKTTZmMFYwcVNRTVJ2MEFyYVV1SHo5X1ZDMjdIZWI0R2o4Q3VnVDNHZWFRZHFkdW85MTFzM0VKU3VMdS14dnFkcjVLcGhCWlNaeDBtTFRtVG81M0VJbmlsVkxUaXdsYVgwR3FmMXdMeGJoNE5MY2hxX3VaV1lBMENUdHk1eUFyUHFWMGlMcHd3aER5eTVn?oc=5",
+      "published": "2026-12-18T14:32:42Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZmNqS3FYMlJmOUlmVU4tQ2NtSUN4djJleGlIV1hQa25ZX3VrZzNJaTVRNmVpaWlzUXRRVi10VWtUUE5XSG9YMmhTUTYyTmFPaHRydDRJNkVsUVphZE92c0ZYMzZsdW1lS21saXZDT3laSng2RXN2dzFWYWFrY0x3aDc3ckhvOVpXOTJR?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     }
   ],
   "blog": {
-    "date": "2026-12-18",
-    "window": "News published on December 17, 2026",
+    "date": "2026-12-19",
+    "window": "News published on December 18, 2026",
     "title": "News in Reverse: start with the verified scope",
-    "dek": "Yesterday’s public feed contained 3 indexed item(s). The daily brief works backward from official scope before adding headlines.",
+    "dek": "Yesterday’s public feed contained 6 indexed item(s). The daily brief works backward from official scope before adding headlines.",
     "paragraphs": [
-      "The headline trail, newest first: Cyclospora cases climb to nearly 14,000 nationwide; Florida reports more than 400; What Consumer Reports says went wrong in the Cyclospora outbreak; The summer the restaurant industry received a food safety wake-up call.",
+      "The headline trail, newest first: More than 11,500 cyclosporiasis cases reported in 41 states: CDC - ABC News; FDA finds potential source of cyclosporiasis outbreak linked to lettuce; Here's where cyclosporiasis is spreading as cases are confirmed in 32 states - ABC News.",
       "The stable reference point remains 1,645 federally confirmed domestically acquired cases across 47 reporting states. State totals may be newer, broader, or include probable cases.",
       "The current federal source finding applies to a large five-state lettuce-linked subset. Water remains a possible general transmission route, but the current CDC and FDA pages do not identify a municipal water system as this outbreak’s source."
     ],
