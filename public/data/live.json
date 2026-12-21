@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:08:01Z",
+  "generatedAt": "2026-12-21T20:13:30Z",
   "alert": {
     "level": "high",
     "score": 81,
@@ -183,43 +183,19 @@
       "summary": "Michigan reported 2,640 cases at the state level and reiterated the need for Cyclospora-specific testing."
     },
     {
-      "title": "More than 11,500 cyclosporiasis cases reported in 41 states: CDC - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
+      "title": "Iceberg lettuce recalled in Florida, 26 other states over Cyclospora risk - WPEC",
+      "source": "WPEC",
       "sourceType": "newsroom",
-      "published": "2026-12-19T07:13:59Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjFGNXdMLUNQNzUzOWJmQmNNV1F4NlRSeWMzXzFHMDBmMWo3elduQ1RpZXZZdl9WUmlvdFB0SkNpdlE0ejdnLUs1bEpTXzM2clZOWHFHa0ptbXJQYU1Yc1duc0xHak5oaTZKSGNneHd2RUd5UXJlSjNwb3JCajJnek9NMnVsM3p4eVJXS0k4X0xham1VZ1ZlTmFEc9IBoAFBVV95cUxQM1dkMWNBZ1VidUtPWHdBZWpEcmFLYU9LRTJ0RnhGeHVmUktNWnJsOEtYNTVzYjJIV0JOUnVCbHVuWUhveTlrVE11ZHh6MjY1WlJheHhVYnRNVW03Wk5FdGJCemJlcV80OVlQWFg5UHlSVzdWTWZNNkNXQ09tUWlHMmc2eFljcUZNLTVoVmotT3NrcWlKRUlQNE5Lb092QTZ3?oc=5",
+      "published": "2026-12-21T10:55:55Z",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOUEo0WG5tT01FZWlIQmNuR3hrbHRiZldJOURtYTV4bkxBeDJaczVOVDZMTmNnbzdGekdRNkNsYkZVbkU4LWg4c0JBcUhaX3J1WWktbVJabmgtTm5ubVM0Rm9CMFFRRWxaWUZDV1QwTHUyekxWaTJzeXYzYXNJZ0FnNEJHVVdRMGdwWlFmSUxydjhibWxyM09odWxYbHpCbVlIT21OR2dvLV9XV1dzSmczd3pseW1EOHJ1bnRLd1NMUlFZTnQ2SGNIaXJYQzlwVGVJVTNPb0RBNEUtZEkxTXRfQlZOR0FVY1V0NlhVUDlXVFFwTHMzT2ZUUEhQTU1uNGx5RE5YbzdybGFUQTRtdktSenJjNzRCenJJdUxsby1sc3VCQ2tFTTFEQk80S1FDYkZZZTBOTWlWUXY4clBhWXA3c1IzMGItS3JqMGdhbU1PXzN5Z2M5MEo0Q1REZEd6WHdfZ0FHb1pFaXNmTV9zWG1xdDd3ekxMV1dxeTFBaEhmc3B5QzZkanFELVFKeV83ZHltX19sZG5tcnpHMHY0bTVUczZVM3M?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
-      "title": "Here's where cyclosporiasis is spreading as cases are confirmed in 32 states - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
+      "title": "How the Butter Chicken Chalupa came to Taco Bell’s rescue - Ad Age",
+      "source": "Ad Age",
       "sourceType": "newsroom",
-      "published": "2026-12-19T06:43:23Z",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZHUXdQQl9hOUN1N0hOb2c1NFVNaXdaNzlGUFlaMmZDR3poLUIzajllQkwyTDJIbmVjNmVxTzFKd2xwRjJnWEstbUdmVHI5dkdwMjc2aTNJaW1FODNfQlZnRTZDZ0hyLUZIbEt5b2N6NWxsRFNXWmpuenBTaGZqM1RHYm8wLUpReER4ei1EOFdHRkxfaWYwdEV1RzDSAaIBQVVfeXFMTzZOYWhBZjdzcVBVY19QbnhkblNhczd5aHJzeFMxMEJjV0V2NmRCR2pEd3VhcGFYRTFQbjlCU3RlNEhEcmExLTZ6SU1WdW10NW4xSWNBUmpUUUlrakpKcmlUQnBiQ3EtZHE4dnNqaDNBWnBIZUMyTEJuOEk1c29VREpfaWJ2VDliM01qbjZub2RLZnkybmRiMXYyOFA0aDNQc3lB?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "How do you prevent cyclosporiasis? Doctor explains - WWMT",
-      "source": "WWMT",
-      "sourceType": "newsroom",
-      "published": "2026-12-19T15:03:54Z",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNT0RIemJBNnVJQktmQzV3N0p6VVVmelBMU01XS3N6OEh5d0tJSHNaM2ZUSzU0VFFMYXAwUTFZcTdZWC1QUDNzbkhlR2psSkEwRGVDZ29JMVBuYUZfaHpsMWNFZmdMbk1VVXN1eXcwNC1BU2loNWlaQmpwOXRnbElqcFhrNlVoTEl6SUhEN05kVUZuSGhhajBUM0Y5NzBWLWM5TENLQnozVDJreVU2Qm1GZkczdThTQmEtaElySnl1SXlvVzV3VVplSVFvcmdrcENLcG56TGdGRm1yaWg0aWd2R256VmoxZUJFN191MDc5QUFBb0xiM052SDBiQjRaOWw2a2FfOGtTMGdzemZ5?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "OSDH: 426 cyclosporiasis cases recorded across Oklahoma - KOKH",
-      "source": "KOKH",
-      "sourceType": "newsroom",
-      "published": "2026-12-19T10:44:27Z",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVpPQ3FNX05YeFhBcmxHM0NyUjhhWmJ4WWJUamU5Mjh1bV9ia3ZDRE8yeFYtQWg4R09UeDhzQWdfOEltaEdFR2xmRl92cUFIRXFHWWFJSTVKUWVvdzh5LVd1blViVzNjeXZ2Q1R6RUhhbGQ2MWIwSl9xMS1oX2picFN2dFZiSWF4M3RtRWRTU0c5N3BTUDFYclFoMWhTa0ctelE?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "Cyclosporiasis outbreak linked to lettuce expands to 15 states - KKTV",
-      "source": "KKTV",
-      "sourceType": "newsroom",
-      "published": "2026-12-19T12:00:47Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWNWaWVlQXpYcUlfMk1UdGlWNDQzbkd6Xy0wZEdjLVBNVDRDaWREVm1vSkF0eGV0SHJ3d1FqM2FMWmdCY0gzWnFES25Dc2ExazEtT3VLc3Q4ZlY2RXJYSlRxd1E4aVdVNVhnYVJQMDg1SnpuN1RwUXlWTFV4UWRZMnJDUjNqZGMxNkFVWmV2a3F6TVRYNUR2bTlHNFM1bEoyNmhPX1BGZw?oc=5",
+      "published": "2026-12-21T10:02:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOckVJRTcyZjQ3aEhnYmJPdVJHSkVyREtxTjBMRnQzUnJpZ09SRDNjNGNuanhaNmFVQkd6M2VpZTlhcFhicUhGYjZvT0ZLYnRJN0NiWW9lQTRtQ3ZEQlhCcjNKdkJHVjBfWFFxTV85SFdNb1YwMm1sdjlhZldXMVR1SkpLTXFHQTM4QmFQVA?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
@@ -231,21 +207,45 @@
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
-      "title": "Weekend Wrap-Up: CDC Closed the Oyster Outbreak at 39 Sick in 17 States and Said, for the First Time, That the Strain Is One It Has Been Watching Since September. CDC’s Final Cyclospora Count Is 21,642, Eighteen Times Last Year, and 8,584 of Them Ar - Marler Blog",
+      "title": "How glassy-winged sharpshooters and ‘duck rice’ shaped our 2026 California ag coverage - Sacramento Bee",
+      "source": "Sacramento Bee",
+      "sourceType": "newsroom",
+      "published": "2026-12-20T23:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GbGFUQUV4SUdOMndrbzAzd0lVdVRwN0c5eWVIYmt2X2pqdFdybkVWRmVGX2JMa1F5YVVlRDhwZVd4ODFGVjhTSFhWV2RxNENJUGZYWkNHbjR1REI2MHhfNVNVT1JuT0tmRGfSAWpBVV95cUxORVR3QS1wMEtFMjZaM0ZCSDZ5TklJS0I1VXFJSTA0VWJScUE1Q1luM3VfWGV0SUtrLTVhN1Y5alhPbWNzT1hOb2ludjN2aUdzdjZtcmZxRVVPSGRvU1UzX0dib21pckd4NTl3?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "Baby Spring Mix recalled in several states over listeria concerns - FOX 5 Atlanta",
+      "source": "FOX 5 Atlanta",
+      "sourceType": "newsroom",
+      "published": "2026-12-21T14:32:58Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSU5KbC03YkJWdjlPTXQwd2VkNG52WFdnN2NrbGNrM3NBNUtYZ010Vkh5QW5YYVMyZEtDTHZveFlpcE9rWHFpem44Z0NkRnRoVWhQYzNfcHpocmlqa1YzdjFwSFJDY3B6SjE2eHBMRnQ0VkZCcTZOMkxkOFpxTjdXeUdUbmx6SDloM0trMlN2bnJhQXdOTnk0TmtWVdIBoAFBVV95cUxNV0RyTHdJbzAxbjM0TENkbFJ3X3ZnNjRlN3pXN2hmYkh6VGF4T21LRVhvY1I0YUQ2MUp2WVNmYXl1U19RdGF2Z0RMcFQtRnFwbEVhUXhocl9Qa24tWjdLQ3ljaDBoTEFSRHhONjVYbmNUU1lqREtTcVZCQ2FTZWpBaUhrSFVfQlE4dFRoUzQ1c1c3Z1RQZzNWdUY0THd5NUJM?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "The Biggest Food Recalls of 2026 Are on Everyone’s List. Here Is What Would Have Stopped Five of Them, or Stopped Them Sooner. - Marler Blog",
       "source": "Marler Blog",
       "sourceType": "newsroom",
-      "published": "2026-12-19T16:03:30Z",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNZUtjdUFJTzItS3JMRVJPMFBqRnhXaXB0bEFfbks2QXlyR2paMW1Pd3kzNEwtTC1KSmdrMXVuaFg1UkNqM2lpTFJ5bmdOQmFSRHd3U0c5aHdFWnhTemU1dnM1b1VwQ0ZRbFJDTFVwTVpIc1ZVLVM0aXFhWFFzbDlSUkRJaEx6QzRCUk1hRjBmUXRCZjRRcVVOSE1xTjI1WDljQTJhVndXNHBSbS1FQ3ktS2wybC1RaW9YMUhuRFRERXUwczdiS0tLQjBzUjkyWXZ3bThaVGlCVjN4eV9SU2x4N0JJNXRnczU2a1JRcllaUG5jME14dDNBY2w4SmlOcGxrbEoxMHBzN3RHa0xZd2hzX04yVXNES2FULXo2M2Q0QnB0OERnQTZUNzc0U0Y5aWNjQUZGd3lZbUM2TnNaQ3hJ?oc=5",
+      "published": "2026-12-20T19:08:31Z",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWDRFZXJjMHdKQmVnQUVJcE5iQTM0Y3doVjFPVVBCVmpIcy1ZbGhXNkhYLTdiYVVpTFMyQi1JWWVJZ1JrYkhyd1Rqdm9WSGI3WWhHWnRHSkFNOGo5dlEybGIzcDF2UklfQW9xQ2FyYWhxaFlkeVdaT2JpallmZXowRlZHWHNFV1lPMzM3OWpzclBIUnBVanQwcjZnT1BJeEtPY1V6SWZaUEJsYmd3a0NKb1F0UXh3dWFsZVpKQU5IdTFBYXloWk5hUWl3VVkzZW13RlRqV1BWejM4amdXeEtKdmt5Snc4UzY3b0JfRXBzLU00Zw?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "Shoppers fill Gather Gulf Coast Christmas Market at The Parlour on Lorraine - NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "sourceType": "newsroom",
+      "published": "2026-12-21T04:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSHZIZEQxTmFHQWVhNjJlSnJ5a1g3OWNiYzJpVENGOWtqOV84RDZ1ZEI5c01ub2dLZlZmak9jQ3pYOFFfaE4zM3pPSUdzRjJPWmRLeEtBYTQ3cDh1YUFHZThKM0V6WHBjYXFIdEd1Uk1ETmV5anhvTF9mRmM5NkgyQzVvOTZIZEhxUzFPMTRUM2pOR28tazJLSjdoOHFtZ2VNY3JUc3E0LWw3MDYtUXZVV2NJNWhocFcybFVXSURhblBpTWhhQy1r?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     }
   ],
   "blog": {
-    "date": "2026-12-20",
-    "window": "News published on December 19, 2026",
+    "date": "2026-12-21",
+    "window": "News published on December 20, 2026",
     "title": "News in Reverse: start with the verified scope",
-    "dek": "Yesterday’s public feed contained 6 indexed item(s). The daily brief works backward from official scope before adding headlines.",
+    "dek": "Yesterday’s public feed contained 3 indexed item(s). The daily brief works backward from official scope before adding headlines.",
     "paragraphs": [
-      "The headline trail, newest first: More than 11,500 cyclosporiasis cases reported in 41 states: CDC - ABC News; Here's where cyclosporiasis is spreading as cases are confirmed in 32 states - ABC News; How do you prevent cyclosporiasis? Doctor explains.",
+      "The headline trail, newest first: Food recalls in 2026 led to deaths, hospitalizations and more recalls; How glassy-winged sharpshooters and ‘duck rice’ shaped our 2026 California ag coverage; The Biggest Food Recalls of 2026 Are on Everyone’s List. Here Is What Would Have Stopped Five of Them, or Stopped Them Sooner..",
       "The stable reference point remains 1,645 federally confirmed domestically acquired cases across 47 reporting states. State totals may be newer, broader, or include probable cases.",
       "The current federal source finding applies to a large five-state lettuce-linked subset. Water remains a possible general transmission route, but the current CDC and FDA pages do not identify a municipal water system as this outbreak’s source."
     ],
