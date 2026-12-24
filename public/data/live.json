@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:53:25Z",
+  "generatedAt": "2026-12-24T17:42:36Z",
   "alert": {
     "level": "high",
     "score": 81,
@@ -183,6 +183,46 @@
       "summary": "Michigan reported 2,640 cases at the state level and reiterated the need for Cyclospora-specific testing."
     },
     {
+      "title": "Cyclospora outbreak: What went wrong? - WRAL",
+      "source": "WRAL",
+      "sourceType": "newsroom",
+      "published": "2026-12-24T16:00:12Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcDB2SjJuUVJSbk9pZ2JwYWM3UlNiVFVUd3JqMVk5ek1sVExGUjRpazMxWDN4cDhtMnh4NnRVbU1JQkNMU2RzZi1TTmlsTGdmV3Uzb1d3LWduRGZsN2tGbV85Tmk0OG9NN3k0NVA0bDlvREh4Z0NVdlY0Tm1WMW5KamExTWZYRGs0NlNYekx0Slk5c21XUnA0?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "RFK Jr. says cyclosporiasis outbreak is 'under control' amid at least 1,600 cases in 5 states - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceType": "newsroom",
+      "published": "2026-12-24T04:26:12Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVpoN0llaXNHWHZ6OWk0endMWXVfNGRJdXBXSlN6MG9ubDFNQjNFM3ppUG41Y1c2X1ViNVdpSG80WEp1akI5QTI3N0FpNlBSZ0p6Mk5rcjhGQWJ5S09ib1A4ZHZaMTFObHpRY2lrQzhBcFVDeWhmVlhubUtoZkZjb21iUkVpODdxdjZ1VUhsUkFhd21GbnRfdG5xUm9NUVBIaUHSAacBQVVfeXFMTzRGX3dQUGxMZWNwOTd2UF8xWW5SeWQ4R0VVZTl5Tld1YUFTYjNvYm5RckdLbTI3VDJ2ZVdkTUl6Zk9WbE0yRXJNRTAwZW9NaVcxOUFSZWVQMmtyZlh3WWhrdFNjcjhBamtpODZkdEptUDJaaEFLaHcyQXVyWElfR2k0cXVQa3FXVzRwa293VlFQRXJ3N29NVll5SS1SZGlfd1E1S1p0ZG8?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "AnnaSophia Robb Says She Contracted Cyclospora at a Friend’s Wedding and Has Suffered the Effects for 3 Years - People.com",
+      "source": "People.com",
+      "sourceType": "newsroom",
+      "published": "2026-12-24T06:06:43Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHJkZlFfWWpub21Hc1FCNVRrV3kxNjNTc2I2eTRUOVowRWVYNVNzcWJlcVo3YjRjMFFmNXZoS016YmJLeHFncHRtRHl1S1VyU1lWc1MyUy10Y1hWMVVJZThfc1BkdjdIOGZTX3ZuU2g4YzlSb25kZEU2eDJqYk95eXZTem53N2R0alNKbktCMFBGdC1ja2hGM1pTaXkyakFEM3ltX05ab0JDQVY0cVBzUnNJOXVlaE5S?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "AnnaSophia Robb details years-long struggle with ‘really bad’ parasite - Page Six",
+      "source": "Page Six",
+      "sourceType": "newsroom",
+      "published": "2026-12-24T17:10:00Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNE1VcGowcVY1eG94SjVqdGhHWmdsc21HWVkteFJSZUw0dXZBN2FKNDhBMzl5S1ZOSzV4TXJxMHhicmZnNXBKZndleXdObVhfc2k5bXBQc1ByLU5kLURmRXlzRHNxQU54al9XeEtfckxheDdxZzdacUxlcTc3MHpBVW9UaWFSc2tBV3JxcFVCM0tmOEJ3UW5pb1JVQVZsNTEyTzhKZTg1NVhCRFpUUEUxLWt6dmgwZw?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "'Sharp rise' in cyclosporiasis cases in UK linked to Mexico travel. Here's what to know - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceType": "newsroom",
+      "published": "2026-12-23T01:32:18Z",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3BjODZZSDd0eHFXOVNIaGZpazY2OFZPWjJRUGpudU9hLXV5TExZUWhsS0xLeWFteG5ERlBSanh0TmJNTGRUVjR5cDllN1NWeUJsZUNJX1RkWkVuTGZRZW9jZ2Y1Q1lkSXB4LXdnTm1RZzJBQVNQdU0xWHY5YnFZQmx6bk5IRUVuLTg5LVdySWpKc1VrTDB1UkE4V0lmTlR6ZEVF0gGoAUFVX3lxTE1mcXJiOEhyZzVjUk9DeW80XzZ3VXdxUW9uekRkekZGbkJuMVFVSDQxUUkwUlpRUHdsMVRqVDkwODB3WFJFVnZJbkNaWWNoc3doTFU3dWUySml5cVZ1OUNoaERvcTRKd29mdEJINFZfWHlMQTdMWUJwajA5dWlLWkpYU1lWSEt6Q29US2RieHlPM1Zjb1RMbWh6M3pMejd1eEpWekVRZ3R3dw?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
       "title": "One Cyclospora outbreak made up about 93% of more than 13,800 illnesses on a 2026 foodborne outbreak list - Medical Daily",
       "source": "Medical Daily",
       "sourceType": "newsroom",
@@ -191,61 +231,21 @@
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
-      "title": "Why it took so long to trace the cyclospora outbreak to iceberg lettuce - KHOU",
-      "source": "KHOU",
+      "title": "Michigan health officials say people can resume regular lettuce-eating habits as new cases of cyclosporiasis slow - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
       "sourceType": "newsroom",
-      "published": "2026-12-21T23:16:53Z",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYmpYbktCbTZOQ041MHM4RkdCX3dKR2dEaDI4Y3ZicmV6em1ySUZrazk5dVVfNE85N0FNVENUcW02U0E4eVE4S0F2R09FdUhxaEFFSDF1OXlDM1VZMTk3WHRYMzk0LXc4eFVscFJDTVo4LWtJVWUteGFSVmhXYmVqN3JpOUlleFJYZnZPVWJHZjYyNFAycGxCcTNyUGVLM3lMNFBLczR3cER0U3RkM0prci1QRno5UzdjSzNmWUlZTjFBemhyNi1qTE5GdDVDQ3dFT3FBVUsyUTBzbDBKR09rNzBfeWFoT2Jj?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "2026 was a bad year for lettuce — and it's ending with another recall - Yahoo Health",
-      "source": "Yahoo Health",
-      "sourceType": "newsroom",
-      "published": "2026-12-23T00:35:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeDRyOFMwQkFVeko3RkpVNDNteDJSWDBlTF9jRnZ6ejluUi1Wb2xXa3o5TFRZekxzc1Rua3BGNDNyZVpCUnZOckstMlEya0F2WklIb3JtREJTc1Q0ZUl6anV2NkZXUzA4X3NjbzhJaW1ZdFA4OWRtaERNcGxCa2NCWnp3UWNKWFVNMFJONUljU1pHVDZGVy1ic1FFb1FON2syX0M1dW9MSXBFUDhnMHVabFdqREwtM0JCcGx2ZEFUdjFRVENNemJKOVFDNHM2M0g0MTdYYWViRlhLWGRwamRObHpLR1pVbzA?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "The FOX 8 stories you cared about most in 2026 - FOX 8 News",
-      "source": "FOX 8 News",
-      "sourceType": "newsroom",
-      "published": "2026-12-22T21:48:48Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80d0YtVzU3VDNrOHljYndJdm1jdmVqaExPei1aZmRWOW54clFLMmFpMEE4LVNVek14bDl1X00xN0ZrQlJhZVBuOXBUalRUQWkzUjdpUmZoRlduVldRMmxaR282UEF1ZXFJcUVubkFIYXU1SC1TUGc2SNIBfkFVX3lxTE1uSmpQZjMtTWtIZ1JpZl9jMjAwR3ZVWHpGa2dlOXN2S0xRVlhVVnFzdFgxQTNkUkdVUE5xR1BuN3FwdnF5blZQVndYaFBIUFl0TTJndlVQWFVDU2RnMjJ1a1V6cHl1TXFkRHFNdFBxUC1UUWlPZ1lURENsaE9qZw?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "Insight expands urgent care hours ahead of holidays - Flint Beat",
-      "source": "Flint Beat",
-      "sourceType": "newsroom",
-      "published": "2026-12-21T23:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTW9oekpmaXY1b2x2VE5JUzBYY2VnUmkxMFpNdS05aE5XR09GY1E3ZTJ2UHg0azVCWlNBVUpISkdQcEdzVHRYZ216bHdtQUwwU3cwYWhKTTZqZDlVTGtsdUswVmphQTVoTU5ud0dPN0hheU50UDJyUE82bk5BOXJvQ1dzUTJUTkU2d3FrY1FVeVRDTDI3dTFpQg?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "Experts connect Trump's firings of public health workers to crises - upi",
-      "source": "upi",
-      "sourceType": "newsroom",
-      "published": "2026-12-22T15:19:29Z",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOenZLaW9wb3FWeFcwMXZkYWU1SGMtdUp2VGEyc0lsZGhidUNXZ1ZCa1JUX0VlLXg1bHRIWTluOUxSMktPeDFOTlFMRlUwSW1QQm1FdjNobDdHQVA5aFFXZzNxcXFlMzJSRWFDMkVVSDc4REgyTzlMa1NXa3lXY29fMUJoYlZNTnR3dGp0WFd3NW5NcWxvVFVVa251ZjB3eGxacWdieGxJa3h4R2p6QnlsTzRPNzhkNFJjQ0FGSkRn0gHDAUFVX3lxTE5rRkNiZE1paGlrZ1NDZEg2OFVMVHhybHUtRGR5NUlmR0NTeE1tbjRlaVlKNjRHWEloWVhhdHprU29rRXI0MnRLc0tqTURiVWpVNHdrS3BUbUkwMTNGMWl4MUxUWm1QTjVrLW16RDJ5Wko2ZTgtS3Z0NkQ5M0dfYmk2TTFPejc4ZEcwVnFQNkZINEYxd0NxOFFXOWN1bUlhcE82bXpPcUxCQXFNeFpadkJoVWRXQjBPTTNGSS03LU52SWJpOA?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "Lettuce Product Recalled In PA After Organism Tied To Deadly Infections Found - Patch",
-      "source": "Patch",
-      "sourceType": "newsroom",
-      "published": "2026-12-21T20:07:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMDRLVkttTXozQTl4VVQyb1VjdkFrOGpBVW9TbV9HNGRkRmNqbEF0RElQRlZVUkFfZzlaNmlvOUt1M1pDSTUtdGQ4aWgxRy1Zc1l1X19BOUlHV2hfTlRVQ05fYUxobGg0TF9tQ3Zsc2ZBQXJ3RkZHbWZKTmRUbHB1UC1sZUVOamFTQUFxLWdzSmNpV0RYaWRhMHprVnAyNEUwU2Z0TUhxdTRUR2vSAcsBQVVfeXFMTUU4M0dlX3lsakx0emM5WHQ4S0pGTkphNTBscjhQV0NiTGV3cGpKSGdiQW9RVnNzZll3STNlRTlCRVRWQ1pxMGF1bzdGdDBkbDUyUXpmeW02eHNhRXRpUHNDZ20zTkdZR0hIQ1VjYXJKVEVvYkJlWG1QamhHQVhicklDeWVMeVI5N1JvMEczYkRCSHVsbmFpckhyRWVTdW1kME5kWGJ2cGFxMlNRemNONVBJYlRzdHljOERJLXF0amZtWWJIU3gybFR0Rzg?oc=5",
+      "published": "2026-12-23T02:44:54Z",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcnh5TDV0UkZKRExZYzBtOGtpekp1TXFLUjJFQ2ZRZUJoSjVIUWdWQ1BUX3BrVWRaeTJRYk1SNzdsSXBKa0hUSlpkUlpIazkyb2FmSmZOSXRtaGdiYTcxNmlHOF9oYW9TTnlRQndRWE9KWHJBaDFJcWY0cV9rZXNHYllpSWphem9qU1F4MG0tMjlQc25qZkFBYnlnb28zdVZjWVRFakcyT1kwSUVp0gGyAUFVX3lxTE82cXNXNDFNT3NOdExUUm85aVRrX05kUkhacDh6S0I4Tkk4djRGRU1MMTFYOGZKZ0h6R0h5a0FoX0xXYWN3NXhHNktSM3RBenNRMWhsTTg2cVFMYWxyYnQ0NFVmd1NyNFlPTV9WVi1TcEVqUElwVWljMGdFUFRJSGZubEhoa3VRRk9tUG51ZjgyWVp1RXdwejJxN251ODh1SWtaVDF4MnplNnhoUXFMNjdxUXc?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     }
   ],
   "blog": {
-    "date": "2026-12-23",
-    "window": "News published on December 22, 2026",
+    "date": "2026-12-24",
+    "window": "News published on December 23, 2026",
     "title": "News in Reverse: start with the verified scope",
-    "dek": "Yesterday’s public feed contained 2 indexed item(s). The daily brief works backward from official scope before adding headlines.",
+    "dek": "Yesterday’s public feed contained 3 indexed item(s). The daily brief works backward from official scope before adding headlines.",
     "paragraphs": [
-      "The headline trail, newest first: The FOX 8 stories you cared about most in 2026; Experts connect Trump's firings of public health workers to crises.",
+      "The headline trail, newest first: 'Sharp rise' in cyclosporiasis cases in UK linked to Mexico travel. Here's what to know - ABC News; One Cyclospora outbreak made up about 93% of more than 13,800 illnesses on a 2026 foodborne outbreak list; Michigan health officials say people can resume regular lettuce-eating habits as new cases of cyclosporiasis slow - ABC News.",
       "The stable reference point remains 1,645 federally confirmed domestically acquired cases across 47 reporting states. State totals may be newer, broader, or include probable cases.",
       "The current federal source finding applies to a large five-state lettuce-linked subset. Water remains a possible general transmission route, but the current CDC and FDA pages do not identify a municipal water system as this outbreak’s source."
     ],
