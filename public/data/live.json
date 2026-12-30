@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:49:15Z",
+  "generatedAt": "2026-12-30T18:25:48Z",
   "alert": {
     "level": "high",
     "score": 81,
@@ -183,6 +183,22 @@
       "summary": "Michigan reported 2,640 cases at the state level and reiterated the need for Cyclospora-specific testing."
     },
     {
+      "title": "CRTV – Understanding the Cyclospora outbreak - KVIA",
+      "source": "KVIA",
+      "sourceType": "newsroom",
+      "published": "2026-12-30T13:05:31Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWXJxbTVSQkN2OWdaaGVnUU5iYmFVNE0wNW9FNlpIdEJRMDdLY3dETzgzVHlmNFYxSW04Wm9DbHZqYklzSmhSWU5rbzl1Uk14YmtzZXNLWXk0UjdHTVc4R2p6ZUtOUzZzSHpfSUJoX2p5bUZldUtGTDg2OTl3TnhQcVlRWGNxYzZGaHRzb1ZPSG5UUkVMT2ZpOA?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "How the Cyclospora Outbreak Reshaped the Produce Industry in 2026 - The Packer",
+      "source": "The Packer",
+      "sourceType": "newsroom",
+      "published": "2026-12-29T19:42:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcV9kNlFhRmQ5Q3ktWjJNZDRMYVJnM2VuTUpIOVQ3bmVGZXFvNDlZc3Ntc3JKV25zTDA3dUtxT1NaSmY1U1VMMEdkYUxrZ1JGdmprOGF0NHA0Xy1CTzdmQ0VGRzNLSXFVa1dEdFlKT3ItcWVaNGNycW1tMHVaODNIc1NDWFBwVnJLaVRrTHB3?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
       "title": "Cyclosporiasis, measles and more: The biggest health stories of 2026 in Mid-Michigan - WILX",
       "source": "WILX",
       "sourceType": "newsroom",
@@ -194,58 +210,42 @@
       "title": "Cyclospora outbreak: What went wrong? - WAFB",
       "source": "WAFB",
       "sourceType": "newsroom",
-      "published": "2026-12-28T12:34:00Z",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDVlJJWl9yNFo0aFFORVFSMnppVktndkJfNkNxZThxRmwxUlktSVdlRkpXdjc2Q3BHWEZuS2g2UGIwQ2VxNGM2dDFmU3hQaGVsTHpndGU0Z0xZWlRIZkJlTGZIRUVzRnVNRDhPSzZxaVVmMDBxeHlN?oc=5",
+      "published": "2026-12-30T00:59:16Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91dGF0dFYzcll2YzVsVkpRUXZHOWlWbWphdkhoMUlIYnlKVnBsU0gyblNfcFFYZkxlUUlldDVNTllJekEwejZ2eTFCYmxhZkg0VnZhYVJkUTFSX3FmQnJrdEQ3bnEyN0YxajJ3WXR5cldjSVNIMnNPRUNpODlzTk0?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     },
     {
-      "title": "Consumer Reports finds shoddy response to Cyclospora outbreak - KSDK",
-      "source": "KSDK",
-      "sourceType": "newsroom",
-      "published": "2026-12-28T15:33:43Z",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNzNsNDB0U2ZEWkw5b2xNVkJITXk4MERlSnRxOW1vNnBrTjIxWWlaLUhfTm84MDFmbXM1SHY1bnhLMzd0MmVtMUM0VHBPV3RwQUh3NE8yU1FQMVN1TFcxamE5TUZjaWhjSTBhblRZNDB2clZSd2hRU01Uc1hyUmN2X2hmNkZ6UGZzamRhbnp0akU1dWVCdHZpeS04MkpZVHFNTVR3dkpJSUt1bDlUTGdOLVRiNFg0SHhtZnVFeFBNVG10TU16UHlhVVljMHZ1UjY4M3RLRDZUblRQcHc?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "Consumer Reports finds gaps in cyclospora outbreak response - WQAD",
-      "source": "WQAD",
-      "sourceType": "newsroom",
-      "published": "2026-12-28T12:34:07Z",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDc3WFpiZzFkRWgyaC1XcUdOLTl4Njgwa3Awb1lsSjVrWVRIbUQwWlhVTEJORWtQZkdiRmQ3cWJCQjRtamJlaWZBVlhsUUZ6V1dJS25NYkFNN05UWWlIUjlPVnNDdkV5ZVRzTi1tT2VsM2hPaW96ZGM3VXlZWVFFaXRqWXo1YWVFQndkWFZLdjc1VFdva1NoOWlnZFRtQlpUSW9JdjBndjZSekhzQ2Q4YnJtNEV1RFN5MTQtbnlLT3JNd05RM3FSQ3RBeDcwdnpvQU1BZVpB?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "Looking back at the top food safety stories of 2026 - Food Safety News",
-      "source": "Food Safety News",
-      "sourceType": "newsroom",
-      "published": "2026-12-28T05:30:35Z",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3Q2dDI1M1lmT2ZLajRvbnpueWJ0RVRNOTZaMGJ1Q19lc0NoU3MwcVhMS3VKdl9SWFdVNGJJQjJiWGNEUkxTamVaVUdqc1QzM2JXVV9YWFd4MjV3ODJRVEREcGU2ZWFmVVdsMDJzNUdNRjU4S1E0ZldpR1Nvb0V1aXo2MFBxa1BIRm0yZjB3c28xYnFDS2E4?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "Here’s a look at some of WXYZ-TV's top stories of 2026 - WXYZ 7 News Detroit",
-      "source": "WXYZ 7 News Detroit",
-      "sourceType": "newsroom",
-      "published": "2026-12-29T14:46:15Z",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNnZ0RW52cGxWZFdxNm9aaldONmt4aDRsWl9hYWtuTXdIclVLQ2lSdGdYamJfMEdYbVdUVE91ZGpwX1lLQkpkU3FsSGxqX3RNT1o1VXBJdkcwOUZpVnpuODh1ZENBVHNDSnJJU29tb29Jd3BxeHFKLXJ0RGdPbnZZWW1ZWGY?oc=5",
-      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
-    },
-    {
-      "title": "2026 brought floods, disease. What did this mean for farmers? - IndyStar",
+      "title": "New Krogers, Buc-ee's coming. Looking back at Indy's 2026 grocery scene - IndyStar",
       "source": "IndyStar",
       "sourceType": "newsroom",
-      "published": "2026-12-28T10:12:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYTBxekJ3R05CQkNXb0pQMjRjWUpfeGpOU3hqbVNoSTdlMHBQcy1TMVdicTI2dk9DdW5iUUFTbXhMSDNmQmFWNjVUSDExOUg3Yk5WSFFKaWsxb011LWFvSDhBLXJLbC05NXZPU3kzcUhQcmtzNDJoWXdJWm5JcHhNMkYyTXY0RThJSGxmdk41Q3Z2YWhtX3gyVDFZeHRUUF9PSVhacWZBc1RJWXRSNXcxSndQeUJCd012cHFWWmJYMXA4ektiSzh4a2Jwb2RaeFBtWE03U01oS0I4anJlamZr?oc=5",
+      "published": "2026-12-30T10:04:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1hkUU9nay1feU90SnlWSWRWbzhVc3lYWmhON1RxVTZ1NUVzZENoamZVVFFnQV80dHliQktEX25iMnFxSDd2WHBLVWJjYnBSS2lZMGk1aDhWYWtGTy1nVkgzSk8tNl8xbHRUeXc5Mm9yZmVLdUpjeVBPRGhOaThtUG5MWXV3Y3lZNmVnVXhVMGFKZkU2aEFqUkNTQlJpblR5Nl9vSjIyM0xHWnMyRGFPUTU4WmwtZGgwU3hiZ2VraDR5NFR5MHhDUDNMdkpWbnBi?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "AnnaSophia Robb caught a ‘really bad’ parasite three years ago that left her with stomach issues - Entertainment Weekly",
+      "source": "Entertainment Weekly",
+      "sourceType": "newsroom",
+      "published": "2026-12-29T20:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12eEtZQXVSTHFpR3ZKNEVSNmdaaU4taW9MMEdzQ00tYnBsQjZUODBNSE1jLTJrT0h5cVVTRHhpUW9zbURGeExFeklZc3NibzhEMlQ1bzlHTldDZUxqSTRBTUxmVXhTaDIxYkZ0bFAtNGVZVldLYm9VSWFB?oc=5",
+      "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
+    },
+    {
+      "title": "Top stories of 2026 - Food Safety News",
+      "source": "Food Safety News",
+      "sourceType": "newsroom",
+      "published": "2026-12-29T05:06:05Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HTm4zaE5WMDZ6dGRkLXBtdkJlNWZsUVZaUnF4QVBxS3pYMmRvMmtkOTRqblIzaHVsUHk5RnB0OTkxYms1ZVFldHkzQS1FR3QzZjZZeUVVdEF2UVo0Wlp1enZhd2NDNHAyRDNR?oc=5",
       "summary": "Headline metadata from the daily news index. Open the source for full context and verify safety actions against CDC or FDA."
     }
   ],
   "blog": {
-    "date": "2026-12-29",
-    "window": "News published on December 28, 2026",
+    "date": "2026-12-30",
+    "window": "News published on December 29, 2026",
     "title": "News in Reverse: start with the verified scope",
     "dek": "Yesterday’s public feed contained 5 indexed item(s). The daily brief works backward from official scope before adding headlines.",
     "paragraphs": [
-      "The headline trail, newest first: Cyclospora outbreak: What went wrong?; Consumer Reports finds shoddy response to Cyclospora outbreak; Consumer Reports finds gaps in cyclospora outbreak response.",
+      "The headline trail, newest first: How the Cyclospora Outbreak Reshaped the Produce Industry in 2026; Cyclosporiasis, measles and more: The biggest health stories of 2026 in Mid-Michigan; AnnaSophia Robb caught a ‘really bad’ parasite three years ago that left her with stomach issues.",
       "The stable reference point remains 1,645 federally confirmed domestically acquired cases across 47 reporting states. State totals may be newer, broader, or include probable cases.",
       "The current federal source finding applies to a large five-state lettuce-linked subset. Water remains a possible general transmission route, but the current CDC and FDA pages do not identify a municipal water system as this outbreak’s source."
     ],
